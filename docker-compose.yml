@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  orchestrator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video-pipeline-orchestrator
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      # Email configuration (set these in .env file or override here)
+      - EMAIL_TRANSPORT_JSON=${EMAIL_TRANSPORT_JSON:-}
+      - EMAIL_FROM=${EMAIL_FROM:-Video Pipeline <noreply@example.com>}
+      # Remote API URL (for connecting to GPU nodes)
+      # Update this to your network IP or hostname
+      - REMOTE_API_BASE_URL=${REMOTE_API_BASE_URL:-http://localhost:9090}
+    volumes:
+      # Persist application data
+      - ./data:/app/data
+      # Optional: Mount Python scripts if you need to modify them
+      # - ./merge.py:/app/merge.py
+      # - ./split.py:/app/split.py
+    restart: unless-stopped
+    networks:
+      - video-pipeline-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3001/api/health', (r) => {process.exit(r.statusCode === 200 ? 0 : 1)})"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+networks:
+  video-pipeline-network:
+    driver: bridge
+    name: video-pipeline-network
+

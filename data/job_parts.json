@@ -1,0 +1,50 @@
+[
+  {
+    "id": "b34598fb-25cd-4196-aba3-130320f1e2d0",
+    "jobId": "18d6084a-7472-4561-a898-7fa4a9fde58e",
+    "index": 1,
+    "nodeId": "42ca6f0c-4188-457b-a587-d02e04348ab2",
+    "nodeName": "GPU - 1",
+    "workerName": "GPU - 1",
+    "status": "completed",
+    "progress": 100,
+    "inputPath": "C:\\Users\\Bharath\\Downloads\\re\\data\\rapid_restore\\18d6084a-7472-4561-a898-7fa4a9fde58e\\parts\\1763448047752-test_v7_part_01.mp4",
+    "outputPath": "C:\\Users\\Bharath\\Downloads\\re\\data\\rapid_restore\\18d6084a-7472-4561-a898-7fa4a9fde58e\\processed\\1763448047752-test_v7_part_01.mp4",
+    "logs": "",
+    "remoteJobId": null,
+    "createdAt": "2025-11-18T06:40:51.299Z",
+    "updatedAt": "2025-11-18T06:40:55.632Z"
+  },
+  {
+    "id": "6a8940cc-94d8-49be-9be7-03c7b48ec40c",
+    "jobId": "4eb7005f-5837-4642-a33b-711c2f4353e6",
+    "index": 1,
+    "nodeId": "42ca6f0c-4188-457b-a587-d02e04348ab2",
+    "nodeName": "GPU - 1",
+    "workerName": "GPU - 1",
+    "status": "completed",
+    "progress": 100,
+    "inputPath": "C:\\Users\\Bharath\\Downloads\\re\\data\\rapid_restore\\4eb7005f-5837-4642-a33b-711c2f4353e6\\parts\\1763449245860-test_v7_part_01.mp4",
+    "outputPath": "C:\\Users\\Bharath\\Downloads\\re\\data\\rapid_restore\\4eb7005f-5837-4642-a33b-711c2f4353e6\\processed\\1763449245860-test_v7_part_01.mp4",
+    "logs": "",
+    "remoteJobId": null,
+    "createdAt": "2025-11-18T07:00:53.542Z",
+    "updatedAt": "2025-11-18T07:00:56.551Z"
+  },
+  {
+    "id": "c2642e37-9554-4459-91a8-dbd06483b30f",
+    "jobId": "8a5ee01c-f521-4a9b-8421-10d670354d12",
+    "index": 1,
+    "nodeId": "42ca6f0c-4188-457b-a587-d02e04348ab2",
+    "nodeName": "GPU - 1",
+    "workerName": "GPU - 1",
+    "status": "uploading",
+    "progress": 5,
+    "inputPath": "C:\\Users\\Bharath\\Downloads\\re\\data\\rapid_restore\\8a5ee01c-f521-4a9b-8421-10d670354d12\\parts\\1763449535060-test_v7_part_01.mp4",
+    "outputPath": null,
+    "logs": "",
+    "remoteJobId": null,
+    "createdAt": "2025-11-18T07:05:39.877Z",
+    "updatedAt": "2025-11-18T07:05:39.890Z"
+  }
+]

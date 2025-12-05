@@ -1,0 +1,62 @@
+[
+  {
+    "id": "42ca6f0c-4188-457b-a587-d02e04348ab2",
+    "name": "GPU - 1",
+    "host": "192.168.27.14",
+    "connectionType": "http",
+    "port": 22,
+    "apiPort": 9090,
+    "user": "",
+    "password": "",
+    "gpu": "RTX 4060",
+    "location": "Docker Container - VPN",
+    "status": "online",
+    "createdAt": "2025-11-17T14:02:39.218Z",
+    "updatedAt": "2025-11-20T14:46:27.220Z"
+  },
+  {
+    "id": "fd16c7f7-1897-4f73-b17d-5db7fcd281b2",
+    "name": "GPU - 2",
+    "host": "192.168.27.12",
+    "connectionType": "http",
+    "port": 22,
+    "apiPort": 9090,
+    "user": "",
+    "password": "",
+    "gpu": "RTX 4060",
+    "location": "Docker Container - VPN",
+    "status": "online",
+    "createdAt": "2025-11-19T17:22:22.579Z",
+    "updatedAt": "2025-12-02T18:43:54.362Z"
+  },
+  {
+    "id": "7b04de61-fa08-4903-9fcf-bd4574e84cee",
+    "name": "GPU - 3",
+    "host": "192.168.27.13",
+    "connectionType": "http",
+    "port": 22,
+    "apiPort": 9090,
+    "user": "",
+    "password": "",
+    "gpu": "RTX - 4060",
+    "location": "Docker Container VPN",
+    "status": "online",
+    "createdAt": "2025-12-02T18:53:21.139Z",
+    "updatedAt": "2025-12-02T18:53:21.139Z"
+  },
+  {
+    "id": "688f9ad0-e7d0-44d0-8a14-6afa009bdbaa",
+    "name": "GPU - 4",
+    "host": "192.168.27.15",
+    "connectionType": "http",
+    "port": 22,
+    "apiPort": 9090,
+    "user": "",
+    "password": "",
+    "gpu": "RTX 5060",
+    "location": "Docker Container - VPN",
+    "status": "offline",
+    "createdAt": "2025-12-03T10:39:11.856Z",
+    "updatedAt": "2025-12-03T12:32:22.875Z"
+  }
+]

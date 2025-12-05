@@ -1,0 +1,23 @@
+# Example override file for local development
+# Copy this to docker-compose.override.yml and customize as needed
+# docker-compose.override.yml is automatically loaded by docker-compose
+
+version: '3.8'
+
+services:
+  orchestrator:
+    environment:
+      # Override environment variables for local development
+      - NODE_ENV=development
+      # Add your email configuration here
+      # - EMAIL_TRANSPORT_JSON={"service":"gmail","auth":{"user":"your-email@gmail.com","pass":"your-app-password"}}
+      # - EMAIL_FROM=Video Pipeline <your-email@gmail.com>
+    volumes:
+      # Mount source code for development (hot reload)
+      - ./server:/app/server
+      - ./src:/app/src
+      - ./index.html:/app/index.html
+      - ./vite.config.js:/app/vite.config.js
+      - ./tailwind.config.js:/app/tailwind.config.js
+      - ./postcss.config.js:/app/postcss.config.js
+
